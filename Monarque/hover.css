@@ -1,0 +1,142 @@
+/* hover.css
+   Hover effects and the hero button. Written with AI help. */
+
+
+/* ---------- 1. Let the mouse reach everything ----------
+   Your hero section sits behind the page (z-index: -1), so the big
+   wrapper boxes were blocking the mouse. These lines let the mouse
+   pass through the empty boxes to the real elements. */
+body * { pointer-events: auto; }
+body, .body-page, main { pointer-events: none; }
+.hero-text, .hero-text * { pointer-events: none; }   /* giant title never blocks the mouse */
+header { position: relative; z-index: 200; }         /* keeps the menu above the giant title */
+
+
+/* ---------- 2. Hero button ("Find Dream Home") ---------- */
+
+.hero-cta {
+    position: absolute;
+    top: 450px;
+    left: 40px;
+    pointer-events: auto;
+    background-color: #fce656;
+    color: #000;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 15px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+
+/* ---------- 3. Smooth change + pointer cursor ---------- */
+.hero-cta, .about-btn, .more-btn, .join-monarque-btn, .contact-monarque-btn,
+.footer-sub-btn, .left-btn, .right-btn, .hamburg-menu {
+    cursor: pointer;
+    transition: background-color .3s ease, color .3s ease, border-color .3s ease,
+                transform .3s ease, box-shadow .3s ease, filter .3s ease;
+}
+
+.book-btn, .join-monarque-visit-btn, .selecting-house-btn-1,
+.news-readmore, .news-readmore-2nd, .news-more-image,
+.footer-menu div, .arsal-lab {
+    cursor: pointer;
+    transition: color .3s ease, opacity .3s ease, transform .3s ease, text-underline-offset .3s ease;
+}
+
+.hero-image-1, .hero-image-2, .hero-image-3, .main-image, .selecting-img,
+.mid-selecting-img, .right-selecting-img, .monarque-news-image,
+.monarque-news-image-2nd, .monarque-news-image-3rd {
+    transition: transform .3s ease;
+}
+
+.hamburg-menu-icon { transition: filter .3s ease; }
+
+
+/* ---------- 4. The hover effects (mouse devices only) ---------- */
+@media (hover: hover) {
+
+    /* buttons */
+    .hero-cta:hover {
+        background-color: #000;
+        color: #fce656;
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .about-btn:hover,
+    .join-monarque-btn:hover {
+        background-color: #fce656;
+        transform: translateY(-3px);
+    }
+
+    .contact-monarque-btn:hover {
+        background-color: #fce656;
+        color: #000;
+        transform: translateY(-3px);
+    }
+
+    .more-btn:hover {
+        background-color: #000;
+        color: #fff;
+        transform: translateY(-3px);
+    }
+
+    .footer-sub-btn:hover {
+        filter: brightness(1.08);
+        transform: translateY(-2px);
+    }
+
+    /* menu button: turns yellow, icon turns black */
+    .hamburg-menu:hover {
+        background-color: #fce656;
+        transform: scale(1.05);
+    }
+    .hamburg-menu:hover .hamburg-menu-icon { filter: invert(1); }
+
+    /* round arrow buttons: turn black, arrow turns white */
+    .left-btn:hover,
+    .right-btn:hover {
+        background-color: #000;
+        border-color: #000;
+    }
+    .left-btn:hover .btn-arrow,
+    .right-btn:hover .btn-arrow { filter: invert(1); }
+
+    /* underlined text links */
+    .book-btn:hover,
+    .join-monarque-visit-btn:hover {
+        color: #fce656;
+        text-underline-offset: 11px;
+    }
+
+    .selecting-house-btn-1:hover,
+    .news-readmore:hover,
+    .news-readmore-2nd:hover { opacity: 0.6; }
+
+    .news-more-image:hover { transform: translate(4px, -4px); }
+
+    /* footer */
+    .footer-menu div:hover {
+        color: #fce656;
+        transform: translateX(4px);
+    }
+    .arsal-lab:hover { color: #fce656; }
+
+    /* images lift a little */
+    .hero-image-1:hover, .hero-image-2:hover, .hero-image-3:hover, .main-image:hover,
+    .selecting-img:hover, .mid-selecting-img:hover, .right-selecting-img:hover,
+    .monarque-news-image:hover, .monarque-news-image-2nd:hover,
+    .monarque-news-image-3rd:hover { transform: translateY(-6px); }
+}
+
+
+/* ---------- 5. Footer email field ---------- */
+.email-input {
+    color: #fff;              /* typed text was black on a dark background */
+    outline: none;
+}
+.email-input::placeholder { color: #6b6b6b; }
+
+.footer-email-btn { transition: box-shadow .3s ease; }
+.footer-email-btn:focus-within { box-shadow: 0 0 0 2px rgba(252, 230, 86, 0.5); }

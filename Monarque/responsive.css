@@ -1,0 +1,584 @@
+/* =========================================================
+   TABLETS & SMALLER LAPTOPS (1200px and below)
+   Resets fixed pixels and absolute positioning so elements
+   stack naturally instead of overlapping.
+   ========================================================= */
+@media (max-width: 1200px) {
+
+    * {
+        box-sizing: border-box;
+    }
+     .news-more-image{
+        width: 25px;
+        position: static;
+    }
+        
+
+    
+    .hamburg-menu {
+        width: 60px;
+        display: flex;
+        position: relative;
+        margin-right: 0;
+    }
+
+    .hamburg-menu-icon{
+        position: absolute;
+        width:25px;
+        left: 18px;
+        top: 3px;
+        
+    }   
+
+
+    .body-page {
+        overflow-x: hidden;
+    }
+
+    /* --- HEADER --- */
+    header {
+        margin: 0;
+        padding: 16px 24px;
+        align-items: center;
+    }
+
+    .Monarque-logo {
+        margin: 0;
+    }
+
+
+
+
+.hero-cta {
+    position:static;
+    margin-top: 100px;
+    top: 850px;
+    left: 40px;
+    pointer-events: auto;
+    background-color: #fce656;
+    color: #000;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 11px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+    .header-text {
+        margin: 0 auto 0 12px; /* Replaces margin-left: -1010px */
+    }
+
+
+    /* --- HERO SECTION --- */
+    .hero-text {
+        position: static;
+        font-size: clamp(3.5rem, 16vw, 10rem);
+        letter-spacing: -0.05em;
+        margin: 10px 24px;
+        mix-blend-mode: normal;
+        color: #000;
+    }
+
+    .hero-section {
+        position: static;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 0 24px 40px;
+    }
+
+    .hero-section-1st,
+    .hero-section-2nd,
+    .hero-section-3rd {
+        width: 100%;
+        height: auto;
+        margin-top: 0;
+        border: none;
+    }
+
+    .hero-section-1st {
+        grid-column: 1 / -1; /* Full width across both columns */
+    }
+
+    .hero-sub-text,
+    .hero-image-1,
+    .hero-image-2 {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-image-1,
+    .hero-image-2 {
+        height: 360px;
+        object-fit: cover;
+    }
+
+    /* --- MAIN CONTENT (DARK SLATE) --- */
+    .main-content {
+        height: auto;
+        margin-top: 40px;
+        padding: 60px 24px;
+    }
+
+    .grid-lines {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .left-main,
+    .mid-main,
+    .right-main {
+        width: 100%;
+        height: auto;
+        border: none;
+    }
+
+    .main-super-text,
+    .hero-image-3,
+    .main-stats,
+    .mid-stats,
+    .left-stats,
+    .stats-title,
+    .stats-title-mid,
+    .stats-title-left,
+    .left-discrp,
+    .mid-discrp,
+    .right-discrp,
+    .main-text,
+    .about-btn,
+    .main-text-2,
+    .main-image {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .main-super-text {
+        font-size: clamp(1.6rem, 4vw, 2.5rem);
+        margin: 0 0 40px;
+    }
+
+    .hero-image-3,
+    .main-image {
+        height: 300px;
+        margin: 16px 0;
+    }
+
+    .about-btn {
+        width: auto;
+        margin: 16px 0;
+    }
+
+    .main-stats,
+    .mid-stats,
+    .left-stats {
+        font-size: clamp(4rem, 12vw, 7rem);
+        margin: 24px 0 8px;
+    }
+
+    /* --- LISTING HOUSES BANNER --- */
+    .listing-houses {
+        background-color: #111;
+        padding-bottom: 40px;
+    }
+
+    .listing-image-1 {
+        width: 100%;
+        height: 400px;
+    }
+
+    .listing-top-text,
+    .listing-title,
+    .listing-discp,
+    .book-btn,
+    .listing-price,
+    .listing-price-2 {
+        position: static;
+        width: auto;
+        margin: 12px 24px;
+    }
+
+    .listing-title {
+        font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+    }
+
+    .listing-price,
+    .listing-price-2 {
+        font-size: clamp(1.5rem, 4vw, 2.2rem);
+    }
+
+    /* --- SELECTING SECTION --- */
+    .selecting-section {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 60px 24px;
+        margin-top: 0;
+    }
+
+    .selecting-text,
+    .owner-text-1,
+    .owner-text,
+    .owner-image,
+    .owner-name,
+    .owner-dscp,
+    .selecting-img,
+    .mid-selecting-img,
+    .right-selecting-img,
+    .selecting-house-name-1,
+    .selecting-house-price-1,
+    .selecting-house-btn-1,
+    .more-btn,
+    .left-btn,
+    .right-btn,
+    .house-image-owner {
+        position: static;
+        width: auto;
+        max-width: 100%;
+    }
+
+    .selecting-text,
+    .owner-text-1,
+    .owner-text,
+    .owner-name,
+    .owner-dscp {
+        grid-column: 1 / -1;
+        margin: 0;
+    }
+
+    .selecting-text {
+        font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    .owner-text-1,
+    .owner-text {
+        font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+        line-height: 1.3;
+    }
+
+    .owner-image {
+        width: 65px;
+        height: 65px;
+    }
+
+    .left-selecting,
+    .mid-selecting,
+    .right-selecting {
+        height: auto;
+        margin-bottom: 0;
+        border: none;
+    }
+
+    .selecting-img,
+    .mid-selecting-img,
+    .right-selecting-img,
+    .house-image-owner {
+        width: 100%;
+        height: 300px;
+    }
+
+    .more-btn {
+        display: block;
+        margin: 20px 0;
+    }
+
+    .left-btn{
+        display: flex;
+        margin-left: 70px;
+    }
+    .right-btn {
+     margin-bottom: 60px;
+     margin-top: -100px;
+    }
+
+    /* --- DISPLAY CONTENT (BLACK SECTION) --- */
+    .display-content {
+        height: auto;
+        margin-top: 0;
+        padding: 60px 24px;
+    }
+
+    .display-lines {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .display-image-1,
+    .display-image-2 {
+        position: static;
+        width: 100%;
+        height: 320px;
+        margin-bottom: 24px;
+    }
+
+    .right-display,
+    .mid-display,
+    .left-display {
+        height: auto;
+        border: none;
+    }
+
+    .display-text,
+    .display-text-dscp,
+    .display-text-2,
+    .display-text-dscp-2,
+    .display-text-mid,
+    .display-text-dscp-mid,
+    .display-text-right,
+    .display-text-dscp-right,
+    .display-text-3,
+    .display-text-dscp-3,
+    .display-stats,
+    .display-stats-mid,
+    .display-stats-num-left,
+    .display-stats-num-mid,
+    .display-stats-num-right,
+    .display-text-dcp-left,
+    .display-text-dcp-mid {
+        position: static;
+        width: 100%;
+    }
+
+    .display-stats,
+    .display-stats-mid {
+        font-size: clamp(4rem, 12vw, 7rem);
+        margin: 24px 0 8px;
+    }
+
+    /* --- JOIN MONARQUE BANNER --- */
+    .join-monarque {
+        background-color: #111;
+        padding-bottom: 40px;
+    }
+
+    .join-monarque-image {
+        width: 100%;
+        height: 380px;
+    }
+
+    .join-monarque-title-text,
+    .join-monarque-discp,
+    .join-monarque-btn,
+    .join-monarque-dscp,
+    .join-monarque-visit-btn {
+        position: static;
+        width: auto;
+        margin: 14px 24px;
+    }
+
+    .join-monarque-btn {
+        display: inline-block;
+    }
+
+    .join-monarque-title-text {
+        font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+    }
+
+    /* --- MONARQUE NEWS & CONTACT --- */
+    .Monarque-news {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 60px 24px;
+    }
+
+    .news-section-1st,
+    .news-section-2nd,
+    .news-section-3rd {
+        height: auto;
+        border: none;
+    }
+
+    .news-title-text,
+    .news-dscp-text,
+    .news-dscp-text-2,
+    .monarque-news-image,
+    .monarque-news-image-2nd,
+    .monarque-news-image-3rd,
+    .news-image-fade,
+    .news-image-fade-2nd,
+    .news-date-text,
+    .news-date-text-2nd,
+    .news-more-text,
+    .news-readmore,
+    .news-readmore-2nd,
+    .monarque-map,
+    .contact-monarque,
+    .contact-monarque-btn {
+        position: static;
+        width: auto;
+        max-width: 100%;
+    }
+
+    .news-image-fade,
+    .news-image-fade-2nd {
+        display: none;
+    }
+
+    .news-date-text,
+    .news-date-text-2nd,
+    .news-more-text {
+        color: #555;
+        display: inline-block;
+        margin-right: 12px;
+    }
+
+    .monarque-news-image,
+    .monarque-news-image-2nd,
+    .monarque-news-image-3rd {
+        width: 100%;
+        height: 360px;
+    }
+
+    .monarque-map {
+        width: 100%;
+        height: 280px;
+        margin-top: 24px;
+    }
+
+    .contact-monarque {
+        font-size: clamp(2rem, 5vw, 3rem);
+        margin: 24px 0 16px;
+    }
+
+    .contact-monarque-btn {
+        display: inline-block;
+    }
+
+    /* --- FOOTER --- */
+    footer {
+        height: auto;
+        padding: 40px 24px;
+    }
+
+    .footer-title {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 30px;
+    }
+
+    .Monarque-logo-2 {
+        position: static;
+        width: clamp(60px, 14vw, 140px);
+        height: clamp(60px, 14vw, 140px);
+        flex-shrink: 0;
+    }
+
+    .monarque-footer-text {
+        position: static;
+        font-size: clamp(2.8rem, 13vw, 8rem);
+    }
+
+    .footer-2nd-text,
+    .footer-dscp-text,
+    .footer-email-btn,
+    .footer-sub-btn,
+    .footer-menu,
+    .monarque-footer-rights,
+    .rights-text,
+    .developer-text {
+        position: static;
+        width: auto;
+    }
+
+    .footer-dscp-text {
+        max-width: 320px;
+    }
+
+    .footer-email-btn {
+        max-width: 300px;
+        margin-bottom: 12px;
+    }
+
+    .footer-sub-btn {
+        margin-bottom: 36px;
+    }
+
+    .footer-menu {
+        grid-template-columns: repeat(4, 1fr);
+        column-gap: 20px;
+        row-gap: 12px;
+        margin-bottom: 40px;
+    }
+
+    .footer-menu div {
+        width: auto;
+    }
+
+    .monarque-footer-rights {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 20px 0 0;
+    }
+}
+
+/* =========================================================
+   MOBILE PHONES (768px and below)
+   Stacks all 2-column grids into a single clean column.
+   ========================================================= */
+@media (max-width: 768px) {
+
+    .hero-section,
+    .grid-lines,
+    .selecting-section,
+    .display-lines,
+    .Monarque-news {
+        grid-template-columns: 1fr;
+    } 
+
+     .hero-cta{
+        font-size: 10px;
+        padding: 8px 10px;
+     }
+    .hamburg-menu {
+        width: 60px;
+        display: flex;
+        position: relative;
+        margin-right: 0;
+    }
+
+    .hamburg-menu-icon{
+        position: absolute;
+        width:25px;
+        left: 18px;
+        top: 3px;
+        
+    }
+   
+
+     .Monarque-logo-2 {
+        margin-right: 100px;
+        margin-top: -40px; 
+        z-index: -10;
+       
+     }
+
+    .footer-menu {
+        grid-template-columns: repeat(2, 1fr);
+        margin-left: 10px;
+    }
+
+    .news-more-image{
+        width: 20px;
+        position: static;
+    }
+
+    .hero-image-1,
+    .hero-image-2,
+    .hero-image-3,
+    .main-image,
+    .listing-image-1,
+    .selecting-img,
+    .mid-selecting-img,
+    .right-selecting-img,
+    .house-image-owner,
+    .display-image-1,
+    .display-image-2,
+    .join-monarque-image,
+    .monarque-news-image,
+    .monarque-news-image-2nd,
+    .monarque-news-image-3rd {
+        height: 260px;
+    }
+}

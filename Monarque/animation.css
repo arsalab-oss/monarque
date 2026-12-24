@@ -1,0 +1,24 @@
+
+
+:root { --ease-out: cubic-bezier(.22, 1, .36, 1); }
+html { scroll-behavior: smooth; }
+
+
+/* ---------- Keyframes ---------- */
+@keyframes fade-up    { from { opacity: 0; translate: 0 40px; } }
+@keyframes slide-down { from { opacity: 0; translate: 0 -30px; } }
+@keyframes char-in    { from { opacity: 0; translate: 0 .4em; rotate: 8deg; filter: blur(14px); } }
+@keyframes img-in     { from { opacity: 0; scale: 1.12; filter: blur(10px); } }
+@keyframes curtain {
+    from { clip-path: inset(0 0 100% 0); scale: 1.18; }
+    to   { clip-path: inset(0);          scale: 1; }
+}
+
+
+/* ---------- Page load (CSS only) ---------- */
+header         { animation: slide-down 1s var(--ease-out) backwards; }
+.hero-cta      { animation: fade-up 1s var(--ease-out) .7s backwards; }
+.hero-sub-text { animation: fade-up 1s var(--ease-out) .85s backwards; }
+.hero-image-1  { animation: curtain 1.5s cubic-bezier(.77, 0, .18, 1) .5s backwards; }
+.hero-image-2  { animation: curtain 1.5s cubic-bezier(.77, 0, .18, 1) .75s backwards; }
+
